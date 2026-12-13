@@ -12,12 +12,42 @@
 
 Compass Pro gives you magnetic, true or grid north on eight compass faces, live GPS, waypoints with go-to guidance, screen-off track recording with GPX, your own offline maps, a spirit level, barometer and sun times. It has no internet permission, so your position never leaves your phone.
 
-- Eight compass faces with magnetic, true or grid north from the built-in World Magnetic Model (WMM2025)
-- Live GPS position, accuracy, speed, satellites and signal details
-- Waypoints with bearing, distance and arrival guidance, and track recording with GPX import and export
-- Coordinates in decimal degrees, DMS, DDM, UTM, MGRS, British National Grid and UPS
-- Your own offline maps (MBTiles), spirit level, inclinometer, barometer and sunrise and sunset
-- No internet permission: no adverts, no tracking, no account
+### The compass
+
+- **Eight compass faces:** Graphite Expedition, Military olive, Nautical brass, Digital blue, Classic steel, Aurora, Amethyst and Copper.
+- **Magnetic, true or grid north:** True north from the built-in World Magnetic Model (WMM2025) once you have a GPS fix. Grid north for UTM or the British National Grid.
+- **Honest readings:** Live sensor confidence and field strength. When a reading is stale or unreliable, the app says so rather than pointing you the wrong way.
+- **Calibration:** Animated live feedback shows when the figure-of-eight has worked.
+- **Bearing lock and sighting:** Lock a bearing to follow, and line up a landmark through the rear camera.
+- **Red night vision:** A red display that keeps your eyes adjusted in the dark.
+
+### Navigation
+
+- **Waypoints:** Save your position or type coordinates, search and sort them, and keep a history.
+- **Find your car:** Save where you parked and walk back to it.
+- **Go to:** Distance, bearing, arrival time and an arrival vibration.
+- **Track recording:** Records with the screen off, with moving time, distance and climb, and splits the track cleanly if GPS drops out.
+- **GPX:** Import and export tracks, routes and waypoints.
+- **Your own offline maps:** Open MBTiles map files you already have, with your track and position on top. The app downloads no maps.
+
+### Coordinates and GPS
+
+- **Every format:** Decimal degrees, DMS, DDM, UTM, MGRS, British National Grid and UPS for the poles.
+- **Live GPS:** Position, accuracy, altitude, speed, course and satellites, with each satellite's signal.
+- **Units:** Degrees, mils or gradians, and metric, imperial or nautical distances.
+
+### Tools
+
+- **Spirit level:** Pitch, roll and gradient on a bubble level.
+- **Barometer:** Pressure and estimated altitude where the phone has a pressure sensor.
+- **Sunrise and sunset:** Times for where you are, in your phone's time zone.
+- **Sensor list:** Every sensor your phone reports.
+
+### Made for you
+
+- **Phones and tablets:** Two-column layouts on wide screens.
+- **Responsiveness and battery:** Choose how quickly the needle reacts and how hard the sensors work.
+- **Encrypted backup:** Back up your waypoints and tracks with a password (AES-256) and restore them on a new phone.
 
 ## Download the Compass Pro APK
 
