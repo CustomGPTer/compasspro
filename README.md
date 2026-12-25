@@ -48,6 +48,7 @@ Compass Pro gives you magnetic, true or grid north on eight compass faces, live 
 - **Phones and tablets:** Two-column layouts on wide screens.
 - **Responsiveness and battery:** Choose how quickly the needle reacts and how hard the sensors work.
 - **Encrypted backup:** Back up your waypoints and tracks with a password (AES-256) and restore them on a new phone.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. It follows your phone, or pick one in Settings > Appearance > Language.
 
 ## Download the Compass Pro APK
 
